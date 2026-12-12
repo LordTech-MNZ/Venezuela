@@ -2,6 +2,11 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>
+  if (location.pathname === '/index.html') {
+    history.replaceState(history.state, '', '/' + location.search + location.hash);
+  }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Propuestas del Movimiento Nacional Zetario para reconstruir Venezuela</title>
 <meta name="description" content="Diagnóstico, propuestas y visión de futuro del Movimiento Nacional Zetario para reconstruir Venezuela.">
